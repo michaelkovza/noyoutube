@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "redirect": {
+        "extensionPath": "/blocked.html"
+      },
+      "type": "redirect"
+    },
+    "condition": {
+      "regexFilter": "^https?://([a-z0-9-]+\\.)*youtube\\.com/.*",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "redirect": {
+        "extensionPath": "/blocked.html"
+      },
+      "type": "redirect"
+    },
+    "condition": {
+      "regexFilter": "^https?://([a-z0-9-]+\\.)*youtu\\.be/.*",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  }
+]

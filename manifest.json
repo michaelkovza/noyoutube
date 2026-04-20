@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "No YouTube",
+  "description": "Blocks access to YouTube pages.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "102",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://youtube.com/*",
+    "*://youtu.be/*",
+    "*://*.youtu.be/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "youtube_block_rules",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "action": {
+    "default_title": "No YouTube"
+  }
+}
